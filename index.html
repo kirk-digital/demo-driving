@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Professional UK driving lessons with experienced instructors. Learn to drive with confidence.">
+  <title>Premier Driving School - Professional Driving Lessons</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="container">
+      <nav class="nav">
+        <div class="nav-logo">
+          <span class="logo-text">Premier</span>
+          <span class="logo-subtitle">Driving School</span>
+        </div>
+
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#features">Why Choose Us</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li class="nav-cta">
+            <button class="btn btn-primary" onclick="scrollToSection('contact')">Book a Lesson</button>
+          </li>
+        </ul>
+
+        <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle mobile menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-background">
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="container">
+      <div class="hero-content">
+        <h1 class="hero-title">
+          Learn to Drive with
+          <span class="hero-title-accent"> Confidence</span>
+        </h1>
+        <p class="hero-subtitle">
+          Professional driving lessons tailored to your needs. 
+          Join hundreds of successful drivers who passed their test with us.
+        </p>
+        <div class="hero-cta">
+          <button class="btn btn-primary btn-large" onclick="scrollToSection('contact')">Book Your First Lesson</button>
+          <button class="btn btn-secondary btn-large" onclick="scrollToSection('contact')">Get a Quote</button>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <div class="stat-number">500+</div>
+            <div class="stat-label">Happy Students</div>
+          </div>
+          <div class="stat">
+            <div class="stat-number">95%</div>
+            <div class="stat-label">Pass Rate</div>
+          </div>
+          <div class="stat">
+            <div class="stat-number">15+</div>
+            <div class="stat-label">Years Experience</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <div class="scroll-mouse">
+        <div class="scroll-wheel"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section id="features" class="features">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Why Choose Us</h2>
+        <p class="section-subtitle">
+          Everything you need to pass your driving test and become a confident driver
+        </p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">✓</div>
+          <h3 class="feature-title">Experienced Instructors</h3>
+          <p class="feature-description">DVSA approved instructors with years of experience teaching learners of all abilities.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">✓</div>
+          <h3 class="feature-title">Flexible Scheduling</h3>
+          <p class="feature-description">Book lessons at times that suit you. Weekend and evening slots available.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">✓</div>
+          <h3 class="feature-title">Modern Vehicles</h3>
+          <p class="feature-description">Learn in clean, modern dual-control vehicles equipped with the latest safety features.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">✓</div>
+          <h3 class="feature-title">Patient Teaching</h3>
+          <p class="feature-description">We understand everyone learns differently. Patient, supportive instruction tailored to you.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">✓</div>
+          <h3 class="feature-title">Test Preparation</h3>
+          <p class="feature-description">Comprehensive mock tests and routes to ensure you're fully prepared for your exam.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">✓</div>
+          <h3 class="feature-title">Competitive Pricing</h3>
+          <p class="feature-description">Transparent pricing with no hidden fees. Packages available for better value.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="services">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Our Services</h2>
+        <p class="section-subtitle">
+          Flexible lesson packages to suit your learning style and schedule
+        </p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card">
+          <h3 class="service-title">Beginner Lessons</h3>
+          <div class="service-price">
+            <span class="price-amount">£35</span>
+            <span class="price-duration">/per hour</span>
+          </div>
+          <p class="service-description">Perfect for complete beginners. Learn the basics from scratch with patient, step-by-step guidance.</p>
+          <ul class="service-features">
+            <li><span class="feature-check">✓</span>First lesson assessment</li>
+            <li><span class="feature-check">✓</span>Basics of car control</li>
+            <li><span class="feature-check">✓</span>Road awareness</li>
+            <li><span class="feature-check">✓</span>Progressive learning</li>
+          </ul>
+          <button class="btn btn-primary service-cta" onclick="scrollToSection('contact')">Book Now</button>
+        </div>
+        <div class="service-card popular">
+          <div class="popular-badge">Most Popular</div>
+          <h3 class="service-title">Intensive Courses</h3>
+          <div class="service-price">
+            <span class="price-amount">£650</span>
+            <span class="price-duration">/week course</span>
+          </div>
+          <p class="service-description">Accelerated learning for those who want to pass quickly. Full-time instruction over 5 days.</p>
+          <ul class="service-features">
+            <li><span class="feature-check">✓</span>5 days intensive training</li>
+            <li><span class="feature-check">✓</span>Up to 40 hours</li>
+            <li><span class="feature-check">✓</span>Mock tests included</li>
+            <li><span class="feature-check">✓</span>Test booking assistance</li>
+          </ul>
+          <button class="btn btn-primary service-cta" onclick="scrollToSection('contact')">Book Now</button>
+        </div>
+        <div class="service-card">
+          <h3 class="service-title">Test Preparation</h3>
+          <div class="service-price">
+            <span class="price-amount">£40</span>
+            <span class="price-duration">/per hour</span>
+          </div>
+          <p class="service-description">Fine-tune your skills before your test. Practice on test routes and master maneuvers.</p>
+          <ul class="service-features">
+            <li><span class="feature-check">✓</span>Mock driving tests</li>
+            <li><span class="feature-check">✓</span>Test routes practice</li>
+            <li><span class="feature-check">✓</span>Maneuver refinement</li>
+            <li><span class="feature-check">✓</span>Confidence building</li>
+          </ul>
+          <button class="btn btn-primary service-cta" onclick="scrollToSection('contact')">Book Now</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section id="testimonials" class="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">What Our Students Say</h2>
+        <p class="section-subtitle">
+          Real feedback from students who passed their test with us
+        </p>
+      </div>
+      <div class="testimonials-carousel">
+        <div class="testimonial-card active" id="testimonialCard">
+          <div class="testimonial-stars" id="testimonialStars"></div>
+          <p class="testimonial-text" id="testimonialText"></p>
+          <div class="testimonial-author">
+            <div class="author-info">
+              <div class="author-name" id="authorName"></div>
+              <div class="author-details" id="authorDetails"></div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonials-indicators" id="testimonialIndicators"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <div class="contact-wrapper">
+        <div class="contact-info">
+          <h2 class="section-title">Get in Touch</h2>
+          <p class="contact-description">
+            Ready to start your driving journey? Contact us today to book your first lesson 
+            or ask any questions you might have.
+          </p>
+          <div class="contact-details">
+            <div class="contact-item">
+              <div class="contact-icon">📞</div>
+              <div>
+                <div class="contact-label">Phone</div>
+                <div class="contact-value">0800 123 4567</div>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">✉️</div>
+              <div>
+                <div class="contact-label">Email</div>
+                <div class="contact-value">info@premierdriving.co.uk</div>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">🕒</div>
+              <div>
+                <div class="contact-label">Hours</div>
+                <div class="contact-value">Mon-Sun: 8am - 8pm</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="contact-form-wrapper">
+          <form class="contact-form" id="contactForm">
+            <div class="form-success" id="formSuccess" style="display: none;">
+              ✓ Thank you! We'll get back to you soon.
+            </div>
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name" required placeholder="John Smith">
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" required placeholder="john@example.com">
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" required placeholder="07123 456789">
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" required rows="5" placeholder="Tell us about your driving goals..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-large">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <div class="footer-logo">
+            <span class="logo-text">Premier</span>
+            <span class="logo-subtitle">Driving School</span>
+          </div>
+          <p class="footer-description">
+            Professional driving instruction across the UK. 
+            Helping you become a confident, safe driver.
+          </p>
+        </div>
+        <div class="footer-section">
+          <h3 class="footer-title">Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#features">Why Choose Us</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h3 class="footer-title">Contact</h3>
+          <ul class="footer-contact">
+            <li>📞 0800 123 4567</li>
+            <li>✉️ info@premierdriving.co.uk</li>
+            <li>🕒 Mon-Sun: 8am - 8pm</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="currentYear"></span> Premier Driving School. All rights reserved.</p>
+        <p class="footer-disclaimer">
+          DVSA Approved Driving Instructors | Fully Insured
+        </p>
+      </div>
+      <button class="footer-scroll-top" onclick="scrollToTop()" aria-label="Scroll to top">↑</button>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
